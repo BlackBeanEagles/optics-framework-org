@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Optics leaderboard: top contributors</title>
-  <meta name="description" content="Outside contributors to Optics ranked by the user impact and craft of their merged pull requests.">
-  <meta name="ai-summary" content="Outside contributors to Optics ranked by the user impact and craft of their merged pull requests.">
+  <meta name="description" content="Optics contributors ranked by the impact and craft of their merged pull requests.">
+  <meta name="ai-summary" content="Optics contributors ranked by the impact and craft of their merged pull requests.">
   <link rel="canonical" href="https://optics-framework.org/leaderboard">
   <link rel="alternate" type="text/markdown" href="leaderboard.md" title="Optics leaderboard, as Markdown">
-  <link rel="stylesheet" href="leaderboard.css?v=cded0fc5f7">
+  <link rel="stylesheet" href="leaderboard.css?v=03c65ee756">
   <script src="leaderboard.js?v=ee237a48dd" defer></script>
   <meta property="og:title" content="Optics leaderboard: top contributors">
-  <meta property="og:description" content="Outside contributors to Optics ranked by the user impact and craft of their merged pull requests.">
+  <meta property="og:description" content="Optics contributors ranked by the impact and craft of their merged pull requests.">
   <meta property="og:image" content="https://optics-framework.org/media/optics-og.jpg">
   <meta property="og:type" content="website">
   <link rel="icon" href="logo.svg" type="image/svg+xml">
@@ -58,88 +58,14 @@
   <main id="main" class="page">
     <div class="wrap">
 <h1>Leaderboard</h1>
-      <p class="lede">Outside contributors moving Optics forward, ranked by the user impact and craft of their merged pull requests.</p>
+      <p class="lede">Ranked by the impact and craft of merged pull requests.</p>
       <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lb-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE680"/><stop offset="0.5" stop-color="#F3BE00"/><stop offset="1" stop-color="#B88A00"/></linearGradient><linearGradient id="lb-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#C9CED6"/><stop offset="1" stop-color="#8A929E"/></linearGradient><linearGradient id="lb-bronze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C08E"/><stop offset="0.5" stop-color="#CD7F32"/><stop offset="1" stop-color="#8C4F1C"/></linearGradient></defs></svg>
       <div class="lb">
-        <div class="lb-note" role="note">
-          <p><strong>Merged work only.</strong> Rankings count pull requests that have already landed. Still have an open PR? A maintainer will review it soon — hang tight.</p>
-          <details class="lb-method">
-            <summary class="label">How scores work</summary>
-            <p>Each merged pull request is reviewed by its actual diff and tests, scored on user impact (T0 chore 1 pt, T1 targeted 3 pts, T2 daily-driver 6 pts, T3 flagship 10 pts; chores capped at 3 pts per contributor) and multiplied by craft (root cause, scope, real tests and proof). Open PRs stay unscored until merged.</p>
-          </details>
-        </div>
         <section class="lb-card" aria-label="Leaderboard at a glance">
           <p class="lb-live"><span class="lb-pulse" aria-hidden="true"></span><span class="label">Live</span><span class="lb-live-text">You're up against <b class="lb-count" data-count="232">232</b> developers and <b class="lb-count" data-count="401">401</b> pull requests. Make yours count.</span></p>
-          <div class="lb-stats">
-            <div class="lb-stat"><b>21</b><span class="label">Ranked</span></div>
-            <div class="lb-stat"><b>27</b><span class="label">Merged PRs</span></div>
-            <div class="lb-stat"><b>300</b><span class="label">Open in review</span></div>
-            <div class="lb-stat"><b>3 Dec</b><span class="label">Updated</span></div>
-          </div>
-        </section>
-        <section class="lb-section" id="impact" aria-labelledby="lb-impact-heading">
-          <div class="lb-sec-head">
-            <h2 id="lb-impact-heading" class="h3">Most impactful contributions</h2>
-            <p class="label">Individual merged PRs that unlocked major workflows or closed high-severity gaps</p>
-          </div>
-          <div class="lb-spot-grid">
-          <article class="lb-spot-card">
-            <div class="lb-spot-top">
-              <a class="lb-spot-pr" href="https://github.com/mozarkai/optics-framework/pull/853" target="_blank" rel="noopener">#853</a>
-              <span class="lb-pill lb-main">Main</span>
-              <a class="lb-spot-author" href="https://github.com/anuj-kumary" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="0" aria-hidden="true">AK</span><span>@anuj-kumary</span></a>
-            </div>
-            <h3><a href="https://github.com/mozarkai/optics-framework/pull/853" target="_blank" rel="noopener">Playwright iframe locating &amp; element listing</a></h3>
-            <p class="lb-spot-solved">Playwright sessions can now find, click, read and list elements inside nested and cross-origin iframes automatically — or target a frame explicitly with frame=A &gt;&gt; frame=B &gt;&gt; target.</p>
-            <p class="lb-spot-daily"><strong>Why teams feel it:</strong> Existing web suites work inside payment, auth and checkout iframes with zero suite changes, and visibility checks clip accurately through every enclosing iframe.</p>
-          </article>
-          <article class="lb-spot-card">
-            <div class="lb-spot-top">
-              <a class="lb-spot-pr" href="https://github.com/mozarkai/optics-framework/pull/1016" target="_blank" rel="noopener">#1016</a>
-              <a class="lb-pill lb-staged" href="https://github.com/mozarkai/optics-framework/pull/811" target="_blank" rel="noopener">Staged in #811</a>
-              <a class="lb-spot-author" href="https://github.com/darved2305" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="0" aria-hidden="true">DA</span><span>@darved2305</span></a>
-            </div>
-            <h3><a href="https://github.com/mozarkai/optics-framework/pull/1016" target="_blank" rel="noopener">Parallel &amp; sharded multi-device execution</a></h3>
-            <p class="lb-spot-solved">Adds optics execute --on and --split to run one suite across a pool of devices simultaneously or shard cases over a queue, with fault-tolerant re-queueing and cross-platform pipe shutdown (#1091).</p>
-            <p class="lb-spot-daily"><strong>Why teams feel it:</strong> Cuts multi-device lab and CI runtimes proportionally to pool size, runs cleanly on Windows too, and never leaves orphaned sessions or cut reports.</p>
-          </article>
-          <article class="lb-spot-card">
-            <div class="lb-spot-top">
-              <a class="lb-spot-pr" href="https://github.com/mozarkai/optics-framework/pull/907" target="_blank" rel="noopener">#907</a>
-              <span class="lb-pill lb-main">Main</span>
-              <a class="lb-spot-author" href="https://github.com/WachasWps" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="1" aria-hidden="true">WA</span><span>@WachasWps</span></a>
-            </div>
-            <h3><a href="https://github.com/mozarkai/optics-framework/pull/907" target="_blank" rel="noopener">Multi-tenant tokens, session isolation &amp; caps</a></h3>
-            <p class="lb-spot-solved">Adds OPTICS_API_TOKENS so each caller on a shared optics serve or MCP server gets its own bearer token, private session ownership (404 across callers) and per-caller session caps (429).</p>
-            <p class="lb-spot-daily"><strong>Why teams feel it:</strong> Teams can safely share one Optics server across CI pipelines and developers without session interference or runaway usage.</p>
-          </article>
-          <article class="lb-spot-card">
-            <div class="lb-spot-top">
-              <a class="lb-spot-pr" href="https://github.com/mozarkai/optics-framework/pull/1137" target="_blank" rel="noopener">#1137</a>
-              <span class="lb-pill lb-main">Main</span>
-              <a class="lb-spot-author" href="https://github.com/Margesh06" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="1" aria-hidden="true">MA</span><span>@Margesh06</span></a>
-            </div>
-            <h3><a href="https://github.com/mozarkai/optics-framework/pull/1137" target="_blank" rel="noopener">Mask Invoke API secrets across every log &amp; report</a></h3>
-            <p class="lb-spot-solved">Registers every token, password, credential header, form secret and cookie learned by Invoke API as a session secret, redacting both raw and escaped forms before logs or events are written.</p>
-            <p class="lb-spot-daily"><strong>Why teams feel it:</strong> Stops accidental token and password leaks in CI artifacts (27 raw leaks in the DummyJSON docs suite dropped to zero).</p>
-          </article>
-          <article class="lb-spot-card">
-            <div class="lb-spot-top">
-              <a class="lb-spot-pr" href="https://github.com/mozarkai/optics-framework/pull/1120" target="_blank" rel="noopener">#1120</a>
-              <span class="lb-pill lb-main">Main</span>
-              <a class="lb-spot-author" href="https://github.com/pranavkrishnadanda" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="0" aria-hidden="true">PR</span><span>@pranavkrishnadanda</span></a>
-            </div>
-            <h3><a href="https://github.com/mozarkai/optics-framework/pull/1120" target="_blank" rel="noopener">Read screen text by OCR while web lookups poll</a></h3>
-            <p class="lb-spot-solved">Runs local OCR in the background during web element polling waits (enabled by default) and verifies hits against a fresh frame before acting.</p>
-            <p class="lb-spot-daily"><strong>Why teams feel it:</strong> Steps targeting canvas or image-rendered web text stop burning the full 10-second DOM timeout before OCR even starts.</p>
-          </article>
-          </div>
         </section>
         <section class="lb-section" id="rankings" aria-labelledby="lb-rank-heading">
-          <div class="lb-sec-head">
-            <h2 id="lb-rank-heading" class="h3">Community rankings</h2>
-            <p class="label">1–3 Dec 2026 · Merged PRs scored, open PRs shown as unscored badges</p>
-          </div>
+          <h2 id="lb-rank-heading" class="h3 lb-sec-head">Community rankings</h2>
           <div class="lb-tools">
             <p class="lb-legend label"><span class="lb-key" data-merged aria-hidden="true"></span>Merged<span class="lb-key lb-key-staged" aria-hidden="true"></span>Staged on branch<span class="lb-key" aria-hidden="true"></span>Open (unscored)</p>
             <input class="lb-search" type="search" placeholder="Search username or PR #" aria-label="Search the leaderboard by GitHub username or pull request number" autocomplete="off" spellcheck="false" hidden>
@@ -279,56 +205,7 @@
           </table>
           <p class="lb-empty" hidden>No ranked contributor or merged pull request matches that. Open PRs appear here once merged.</p>
           <nav class="lb-pager" aria-label="Leaderboard pages" hidden></nav>
-        </section>
-        <section class="lb-section" id="craft" aria-labelledby="lb-craft-heading">
-          <div class="lb-sec-head">
-            <h2 id="lb-craft-heading" class="h3">Craft standouts</h2>
-            <p class="label">Root-cause fixes, real end-to-end tests and clean, self-contained PRs</p>
-          </div>
-          <div class="lb-craft-grid">
-          <article class="lb-craft-card">
-            <div class="lb-craft-head">
-              <a class="lb-user" href="https://github.com/darved2305" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="0" aria-hidden="true">DA</span><span>@darved2305</span></a>
-              <span class="label">2 merged PRs</span>
-            </div>
-            <p>Landed 2,400+ lines of process-pool orchestration and cross-platform IPC across 2 PRs with 31 zero-mock integration tests and measured millisecond stop-latency proofs.</p>
-          </article>
-          <article class="lb-craft-card">
-            <div class="lb-craft-head">
-              <a class="lb-user" href="https://github.com/anuj-kumary" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="0" aria-hidden="true">AK</span><span>@anuj-kumary</span></a>
-              <span class="label">3 merged PRs</span>
-            </div>
-            <p>Shipped 3 PRs with zero-mock Starlette and Playwright journeys, unified HTTP guards cleanly across serve and MCP, and resolved 37 iframe review threads autonomously.</p>
-          </article>
-          <article class="lb-craft-card">
-            <div class="lb-craft-head">
-              <a class="lb-user" href="https://github.com/rajofearth" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="2" aria-hidden="true">RA</span><span>@rajofearth</span></a>
-              <span class="label">2 merged PRs</span>
-            </div>
-            <p>Two single-commit surgical fixes with zero review comments, each backed by a real reproduction test that failed on main and passed on the PR.</p>
-          </article>
-          <article class="lb-craft-card">
-            <div class="lb-craft-head">
-              <a class="lb-user" href="https://github.com/0xV0YD" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="3" aria-hidden="true">0X</span><span>@0xV0YD</span></a>
-              <span class="label">1 merged PR</span>
-            </div>
-            <p>Built the optics live command queue with 16 real prompt_toolkit event-loop tests (73 assertions), clean state-machine transitions and full documentation.</p>
-          </article>
-          <article class="lb-craft-card">
-            <div class="lb-craft-head">
-              <a class="lb-user" href="https://github.com/agnij-dutta" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="0" aria-hidden="true">AD</span><span>@agnij-dutta</span></a>
-              <span class="label">1 merged PR</span>
-            </div>
-            <p>Fixed silent CSV and JSON type coercion in 5 lines at parse time, verified by a clean 4-source parametrized spec table with zero mocks.</p>
-          </article>
-          <article class="lb-craft-card">
-            <div class="lb-craft-head">
-              <a class="lb-user" href="https://github.com/xiskg" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="2" aria-hidden="true">XI</span><span>@xiskg</span></a>
-              <span class="label">1 merged PR</span>
-            </div>
-            <p>Eliminated false passes on missing native dropdown options across both Playwright and Selenium, proved by real browser journeys for both engines.</p>
-          </article>
-          </div>
+          <p class="lb-scoring">Scored on impact, real-world QA problem solving, code architecture and craft.</p>
         </section>
         <section class="lb-section lb-queue" id="landing-soon" aria-label="Approved pull requests waiting to land">
           <details class="lb-queue-box">
@@ -365,35 +242,6 @@
             <li><a href="https://github.com/mozarkai/optics-framework/pull/884" target="_blank" rel="noopener"><span class="lb-num">#884</span><span class="lb-queue-title">fix(web): list the elements inside open shadow roots</span></a><a class="lb-queue-user" href="https://github.com/Purv-Kabaria" target="_blank" rel="noopener">@Purv-Kabaria</a></li>
             </ul>
           </details>
-        </section>
-        <section class="lb-section lb-team" id="maintainers" aria-labelledby="lb-team-heading">
-          <div class="lb-sec-head">
-            <h2 id="lb-team-heading" class="h3">Core maintainers</h2>
-            <p class="label">Tracked separately so community contributors keep the spotlight</p>
-          </div>
-          <div class="lb-team-list">
-          <div class="lb-team-row">
-            <div class="lb-team-who">
-              <a class="lb-user" href="https://github.com/chinmayajha" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="1" aria-hidden="true">CH</span><span>@chinmayajha</span></a>
-              <span class="label">6 merged PRs</span>
-            </div>
-            <div class="lb-pr-wrap"><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/1423" title="refactor(errors): keep the docs page of an error code on its ErrorSpec" target="_blank" rel="noopener" data-merged>#1423</a><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/1396" title="ci: faster pull request checks" target="_blank" rel="noopener" data-merged>#1396</a><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/1097" title="ci: run the test and CodeQL jobs on merge queue runs" target="_blank" rel="noopener" data-merged>#1097</a><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/1031" title="ci: report the required checks on merge queue runs" target="_blank" rel="noopener" data-merged>#1031</a><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/851" title="fix: review fixes for the devices block (staged in #811)" target="_blank" rel="noopener" data-merged>#851 <span class="lb-chip-tag">in #811</span></a><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/828" title="fix: desktop text, step values and caption fields" target="_blank" rel="noopener" data-merged>#828</a></div>
-          </div>
-          <div class="lb-team-row">
-            <div class="lb-team-who">
-              <a class="lb-user" href="https://github.com/kun-codes" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="1" aria-hidden="true">KC</span><span>@kun-codes</span></a>
-              <span class="label">2 merged PRs</span>
-            </div>
-            <div class="lb-pr-wrap"><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/970" title="chore: bump version to 1.11.7" target="_blank" rel="noopener" data-merged>#970</a><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/966" title="revert: keep a keyword's value through its own store_as param" target="_blank" rel="noopener" data-merged>#966</a></div>
-          </div>
-          <div class="lb-team-row">
-            <div class="lb-team-who">
-              <a class="lb-user" href="https://github.com/ARYANK-08" target="_blank" rel="noopener"><span class="lb-avatar" data-hue="3" aria-hidden="true">A0</span><span>@ARYANK-08</span></a>
-              <span class="label">1 merged PR</span>
-            </div>
-            <div class="lb-pr-wrap"><a class="lb-chip" href="https://github.com/mozarkai/optics-framework/pull/822" title="fix(appium): read a TV's page source as its DOM made XML" target="_blank" rel="noopener" data-merged>#822</a></div>
-          </div>
-          </div>
         </section>
       </div>
     </div>

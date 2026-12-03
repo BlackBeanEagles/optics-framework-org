@@ -1,16 +1,6 @@
 # Leaderboard
 
-Outside contributors moving Optics forward, ranked by the user impact and craft of their merged pull requests. 232 developers have raised 401 pull requests (27 merged in 1–3 Dec 2026). Updated 3 Dec 2026.
-
-> **Merged work only.** Rankings count pull requests that have already landed. Still have an open PR? A maintainer will review it soon — hang tight.
-
-## Most impactful contributions
-
-- **[#853](https://github.com/mozarkai/optics-framework/pull/853) — Playwright iframe locating & element listing** by [@anuj-kumary](https://github.com/anuj-kumary) (Merged to main): Playwright sessions can now find, click, read and list elements inside nested and cross-origin iframes automatically — or target a frame explicitly with frame=A &gt;&gt; frame=B &gt;&gt; target. Existing web suites work inside payment, auth and checkout iframes with zero suite changes, and visibility checks clip accurately through every enclosing iframe.
-- **[#1016](https://github.com/mozarkai/optics-framework/pull/1016) — Parallel & sharded multi-device execution** by [@darved2305](https://github.com/darved2305) (Staged in #811 (feat/multi-device)): Adds optics execute --on and --split to run one suite across a pool of devices simultaneously or shard cases over a queue, with fault-tolerant re-queueing and cross-platform pipe shutdown (#1091). Cuts multi-device lab and CI runtimes proportionally to pool size, runs cleanly on Windows too, and never leaves orphaned sessions or cut reports.
-- **[#907](https://github.com/mozarkai/optics-framework/pull/907) — Multi-tenant tokens, session isolation & caps** by [@WachasWps](https://github.com/WachasWps) (Merged to main): Adds OPTICS\_API\_TOKENS so each caller on a shared optics serve or MCP server gets its own bearer token, private session ownership (404 across callers) and per-caller session caps (429). Teams can safely share one Optics server across CI pipelines and developers without session interference or runaway usage.
-- **[#1137](https://github.com/mozarkai/optics-framework/pull/1137) — Mask Invoke API secrets across every log & report** by [@Margesh06](https://github.com/Margesh06) (Merged to main): Registers every token, password, credential header, form secret and cookie learned by Invoke API as a session secret, redacting both raw and escaped forms before logs or events are written. Stops accidental token and password leaks in CI artifacts (27 raw leaks in the DummyJSON docs suite dropped to zero).
-- **[#1120](https://github.com/mozarkai/optics-framework/pull/1120) — Read screen text by OCR while web lookups poll** by [@pranavkrishnadanda](https://github.com/pranavkrishnadanda) (Merged to main): Runs local OCR in the background during web element polling waits (enabled by default) and verifies hits against a fresh frame before acting. Steps targeting canvas or image-rendered web text stop burning the full 10-second DOM timeout before OCR even starts.
+Ranked by the impact and craft of merged pull requests. 232 developers have raised 401 pull requests (27 merged in 1–3 Dec 2026). Updated 3 Dec 2026.
 
 ## Community rankings
 
@@ -38,20 +28,7 @@ Outside contributors moving Optics forward, ranked by the user impact and craft 
 | 19 | [@Mayank21222](https://github.com/Mayank21222) | [#1177](https://github.com/mozarkai/optics-framework/pull/1177) test: add a journey for strict element matching<br>[+ 4 open](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+is%3Aopen+author%3AMayank21222) | 1.25 |
 | 19 | [@sarcasticpanda](https://github.com/sarcasticpanda) | [#1111](https://github.com/mozarkai/optics-framework/pull/1111) test(playwright): cover window switching across browser engines<br>[+ 3 open](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+is%3Aopen+author%3Asarcasticpanda) | 1.25 |
 
-## Craft standouts
-
-- **[@darved2305](https://github.com/darved2305)** (2 merged): Landed 2,400+ lines of process-pool orchestration and cross-platform IPC across 2 PRs with 31 zero-mock integration tests and measured millisecond stop-latency proofs.
-- **[@anuj-kumary](https://github.com/anuj-kumary)** (3 merged): Shipped 3 PRs with zero-mock Starlette and Playwright journeys, unified HTTP guards cleanly across serve and MCP, and resolved 37 iframe review threads autonomously.
-- **[@rajofearth](https://github.com/rajofearth)** (2 merged): Two single-commit surgical fixes with zero review comments, each backed by a real reproduction test that failed on main and passed on the PR.
-- **[@0xV0YD](https://github.com/0xV0YD)** (1 merged): Built the optics live command queue with 16 real prompt\_toolkit event-loop tests (73 assertions), clean state-machine transitions and full documentation.
-- **[@agnij-dutta](https://github.com/agnij-dutta)** (1 merged): Fixed silent CSV and JSON type coercion in 5 lines at parse time, verified by a clean 4-source parametrized spec table with zero mocks.
-- **[@xiskg](https://github.com/xiskg)** (1 merged): Eliminated false passes on missing native dropdown options across both Playwright and Selenium, proved by real browser journeys for both engines.
-
-## Core maintainers
-
-- **[@chinmayajha](https://github.com/chinmayajha)** (6 merged): [#1423](https://github.com/mozarkai/optics-framework/pull/1423), [#1396](https://github.com/mozarkai/optics-framework/pull/1396), [#1097](https://github.com/mozarkai/optics-framework/pull/1097), [#1031](https://github.com/mozarkai/optics-framework/pull/1031), [#851](https://github.com/mozarkai/optics-framework/pull/851), [#828](https://github.com/mozarkai/optics-framework/pull/828)
-- **[@kun-codes](https://github.com/kun-codes)** (2 merged): [#970](https://github.com/mozarkai/optics-framework/pull/970), [#966](https://github.com/mozarkai/optics-framework/pull/966)
-- **[@ARYANK-08](https://github.com/ARYANK-08)** (1 merged): [#822](https://github.com/mozarkai/optics-framework/pull/822)
+Scored on impact, real-world QA problem solving, code architecture and craft.
 
 ---
 
