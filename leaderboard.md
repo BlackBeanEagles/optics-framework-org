@@ -1,6 +1,6 @@
 # Leaderboard
 
-Ranked by the impact and craft of merged pull requests. 274 developers have raised 560 pull requests (78 merged in 1–6 Dec 2026). Updated 6 Dec 2026.
+Ranked by the impact and craft of merged pull requests. 275 developers have raised 562 pull requests (78 merged in 1–6 Dec 2026). Updated 7 Dec 2026.
 
 ## Community rankings
 
